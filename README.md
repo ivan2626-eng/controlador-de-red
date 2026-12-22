@@ -35,6 +35,21 @@ automáticamente el modo de ping como alternativa (no necesita nada extra).
 python main.py
 ```
 
+## Descargar el programa
+
+- En Windows, abre la sección **Releases** del repositorio y descarga
+  `ControladorRed.exe`.
+- Para publicar una versión nueva, crea y sube una etiqueta desde Git:
+
+```bash
+git tag v1.0.0
+git push origin v1.0.0
+```
+
+GitHub Actions compilará el ejecutable automáticamente y lo añadirá a un
+Release llamado `v1.0.0`. También puedes iniciar la compilación manualmente
+desde la pestaña **Actions** usando **Build and release Windows app**.
+
 En Linux/Mac, para que el escaneo ARP funcione mejor, ejecuta con permisos
 de administrador:
 
