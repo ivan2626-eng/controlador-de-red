@@ -82,3 +82,9 @@ cada marca, ya que cada una requiere su propia librería o API.
 - `scanner.py` — descubrimiento de dispositivos (ARP/ping) y detección de puertos.
 - `wol.py` — envío de paquetes mágicos Wake-on-LAN.
 - `requirements.txt` — dependencias.
+
+Markdown
+
+## Donaciones (Bitcoin)
+
+**Direccion BTC:** bc1q5amteyf72lzvwtsreq4swje52musen6x83qmly
