@@ -83,8 +83,10 @@ cada marca, ya que cada una requiere su propia librería o API.
 - `wol.py` — envío de paquetes mágicos Wake-on-LAN.
 - `requirements.txt` — dependencias.
 
-Markdown
+## Donaciones (Bitcoin / Electrum)
 
-## Donaciones (Bitcoin)
+Si quieres apoyar el proyecto:
 
-**Direccion BTC:** bc1q5amteyf72lzvwtsreq4swje52musen6x83qmly
+**Dirección BTC:** `bc1q5amteyf72lzvwtsreq4swje52musen6x83qmly`
+
+![QR Donación Bitcoin Electrum](donation-electrum-qr.png)
